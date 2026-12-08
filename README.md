@@ -2,9 +2,9 @@
 
 Marcador personalizable para las partidas online de Fightcade FBNeo. Funciona tanto al jugar como al mirar una partida en directo. Incluye **Fightcade ScoreBar Layout Designer**, una aplicación para editar el marcador con vista previa.
 
-**Versión 1.6.3** · **Windows** · **Fightcade 2.1.45 con FBNeo 0.2.97.44-55**
+**Versión 1.6.4** · **Windows** · **Fightcade 2.1.45 con FBNeo 0.2.97.44-55**
 
-[Descargar instalador v1.6.3](https://github.com/Nirvanatistos/Fightcade-Score-Bar-Advanced/releases/tag/v1.6.3)
+[Descargar instalador v1.6.4](https://github.com/Nirvanatistos/Fightcade-Score-Bar-Advanced/releases/tag/v1.6.4)
 
 ![Marcador de Fightcade Score Bar Advanced durante una partida de Garou](docs/images/marcador-en-partida.png)
 
@@ -17,13 +17,13 @@ Marcador personalizable para las partidas online de Fightcade FBNeo. Funciona ta
 ## Qué muestra el mod
 
 - **Marcador en vivo.** El VS queda centrado, con los nicks, puntajes, banderas y rangos a los lados. El signo `?` indica que el jugador aún no tiene rango en esa sala.
-- **Avisos del set.** `Win` y `Lose` aparecen brevemente al sumar una victoria. En ranked, `Match Point` indica que falta una victoria para completar el FT. El aviso inicia su animación de salida a los 10 segundos, con un temporizador independiente para cada jugador. Al finalizar el set, aparecen `Winner` y `Loser`.
+- **Avisos del set.** `Win` y `Lose` aparecen brevemente al sumar una victoria. En ranked, `Match Point` indica que falta una victoria para completar el FT. El aviso queda visible de forma predeterminada mientras el jugador tenga Match Point. Marca **10 s** en la fila **Match Point** para que se retire automáticamente, con un temporizador independiente para cada jugador. Al finalizar el set, aparecen `Winner` y `Loser`.
 - **Información de la partida.** El bloque inferior muestra el contador de espectadores y el tipo de partida. En ranked muestra también el límite de victorias, por ejemplo `Ranked Match (FT5)`.
 - **Animaciones.** El fondo, las banderas, el bloque inferior y el marcador entran por etapas. Los puntajes cambian con una transición suave. El mod respeta **Big Overlay**.
 
 ## Instalación
 
-1. Descarga el archivo `fightcade-score-bar-advanced-v1.6.3.exe` desde [Releases](https://github.com/Nirvanatistos/Fightcade-Score-Bar-Advanced/releases/tag/v1.6.3).
+1. Descarga el archivo `fightcade-score-bar-advanced-v1.6.4.exe` desde [Releases](https://github.com/Nirvanatistos/Fightcade-Score-Bar-Advanced/releases/tag/v1.6.4).
 2. Cierra Fightcade, FBNeo y Layout Designer si están abiertos.
 3. Ejecuta el instalador. Usa **Examinar** para seleccionar la carpeta que contiene `Fightcade2.exe`.
 4. Revisa los archivos que se respaldarán y completa la instalación. Abre **Fightcade ScoreBar Layout Designer.exe** desde esa misma carpeta.
@@ -89,6 +89,6 @@ Si desinstalaste con la versión 1.6.2 o anterior, busca tus temas en `Score Bar
 
 El instalador se distribuye sin firma Authenticode y Windows SmartScreen puede mostrar un aviso de editor desconocido.
 
-El mod está basado en [Fightcade FBNeo](https://github.com/fightcadeorg/fightcade-fbneo). La [release v1.6.3](https://github.com/Nirvanatistos/Fightcade-Score-Bar-Advanced/releases/tag/v1.6.3) incluye el código fuente, la licencia original de FBNeo y los archivos de compilación del diseñador, el instalador y el desinstalador.
+El mod está basado en [Fightcade FBNeo](https://github.com/fightcadeorg/fightcade-fbneo). La [release v1.6.4](https://github.com/Nirvanatistos/Fightcade-Score-Bar-Advanced/releases/tag/v1.6.4) incluye el código fuente, la licencia original de FBNeo y los archivos de compilación del diseñador, el instalador y el desinstalador.
 
 Creado por **[OSG]~Nirvana**. Para preguntas o sugerencias, usa **Soporte/Ideas** en Layout Designer o visita el [Discord del proyecto](https://discord.gg/rVyrXzDaE7).

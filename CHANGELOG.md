@@ -1,5 +1,9 @@
 # Historial de cambios
 
+## 1.6.4
+
+- Match Point permanece visible de forma predeterminada. La casilla **10 s** de su fila permite retirarlo automáticamente después de ese tiempo.
+
 ## 1.6.3
 
 - Conserva los temas personales en la carpeta de Fightcade al desinstalar, para que vuelvan a aparecer al reinstalar. **Abrir carpeta** abre directamente los temas personales.
