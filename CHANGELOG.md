@@ -1,5 +1,9 @@
 # Historial de cambios
 
+## 1.6.3
+
+- Conserva los temas personales en la carpeta de Fightcade al desinstalar, para que vuelvan a aparecer al reinstalar. **Abrir carpeta** abre directamente los temas personales.
+
 ## 1.6.2
 
 - Layout Designer se vuelve a abrir automáticamente al terminar una actualización iniciada desde **Actualizar ahora**.
