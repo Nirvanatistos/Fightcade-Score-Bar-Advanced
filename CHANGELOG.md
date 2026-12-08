@@ -1,5 +1,9 @@
 # Historial de cambios
 
+## 1.6.1
+
+- Añade control de ancho y color del contorno por elemento de texto, con vista previa y guardado en perfiles y temas.
+
 ## 1.6.0
 
 - **Actualizar ahora** descarga y verifica el instalador de GitHub, cierra Layout Designer e instala la actualización en la misma carpeta de Fightcade.
