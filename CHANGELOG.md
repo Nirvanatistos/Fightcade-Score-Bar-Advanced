@@ -1,5 +1,9 @@
 # Historial de cambios
 
+## 1.6.0
+
+- **Actualizar ahora** descarga y verifica el instalador de GitHub, cierra Layout Designer e instala la actualización en la misma carpeta de Fightcade.
+
 ## 1.5.9
 
 - Muestra la versión instalada en la barra de título de Layout Designer.
