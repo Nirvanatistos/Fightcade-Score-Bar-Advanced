@@ -1,5 +1,9 @@
 # Historial de cambios
 
+## 1.5.6
+
+- Corrige el error de formato que podía impedir que se mostrara la tabla del Layout Designer. Las casillas de paréntesis siguen disponibles por separado en Puntaje P1 y Puntaje P2.
+
 ## 1.5.5
 
 - Comprueba las nuevas versiones de GitHub al abrir Layout Designer.

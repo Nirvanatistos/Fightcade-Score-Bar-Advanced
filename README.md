@@ -2,9 +2,9 @@
 
 Marcador personalizable para las partidas online de Fightcade FBNeo. Funciona tanto al jugar como al mirar una partida en directo. Incluye **Fightcade ScoreBar Layout Designer**, una aplicación para editar el marcador con vista previa.
 
-**Versión 1.5.5** · **Windows** · **Fightcade 2.1.45 con FBNeo 0.2.97.44-55**
+**Versión 1.5.6** · **Windows** · **Fightcade 2.1.45 con FBNeo 0.2.97.44-55**
 
-[Descargar instalador v1.5.5](https://github.com/Nirvanatistos/Fightcade-Score-Bar-Advanced-v1.2/releases/tag/v1.5.5)
+[Descargar instalador v1.5.6](https://github.com/Nirvanatistos/Fightcade-Score-Bar-Advanced/releases/tag/v1.5.6)
 
 ![Marcador de Fightcade Score Bar Advanced durante una partida de Garou](docs/images/marcador-en-partida.png)
 
@@ -23,7 +23,7 @@ Marcador personalizable para las partidas online de Fightcade FBNeo. Funciona ta
 
 ## Instalación
 
-1. Descarga el archivo `fightcade-score-bar-advanced-v1.5.5.exe` desde [Releases](https://github.com/Nirvanatistos/Fightcade-Score-Bar-Advanced-v1.2/releases/tag/v1.5.5).
+1. Descarga el archivo `fightcade-score-bar-advanced-v1.5.6.exe` desde [Releases](https://github.com/Nirvanatistos/Fightcade-Score-Bar-Advanced/releases/tag/v1.5.6).
 2. Cierra Fightcade, FBNeo y Layout Designer si están abiertos.
 3. Ejecuta el instalador. Usa **Examinar** para seleccionar la carpeta que contiene `Fightcade2.exe`.
 4. Revisa los archivos que se respaldarán y completa la instalación. Abre **Fightcade ScoreBar Layout Designer.exe** desde esa misma carpeta.
@@ -79,6 +79,6 @@ El desinstalador recupera los archivos del respaldo, archiva los temas y demás 
 
 El instalador se distribuye sin firma Authenticode y Windows SmartScreen puede mostrar un aviso de editor desconocido.
 
-El mod está basado en [Fightcade FBNeo](https://github.com/fightcadeorg/fightcade-fbneo). La [release v1.5.5](https://github.com/Nirvanatistos/Fightcade-Score-Bar-Advanced-v1.2/releases/tag/v1.5.5) incluye el código fuente, la licencia original de FBNeo y los archivos de compilación del diseñador, el instalador y el desinstalador.
+El mod está basado en [Fightcade FBNeo](https://github.com/fightcadeorg/fightcade-fbneo). La [release v1.5.6](https://github.com/Nirvanatistos/Fightcade-Score-Bar-Advanced/releases/tag/v1.5.6) incluye el código fuente, la licencia original de FBNeo y los archivos de compilación del diseñador, el instalador y el desinstalador.
 
 Creado por **[OSG]~Nirvana**. Para preguntas o sugerencias, usa **Soporte/Ideas** en Layout Designer o visita el [Discord del proyecto](https://discord.gg/rVyrXzDaE7).
