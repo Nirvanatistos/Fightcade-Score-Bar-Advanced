@@ -1,41 +1,75 @@
 # Fightcade Score Bar Advanced
 
-Fightcade Score Bar Advanced mejora la barra de partidas online de Fightcade FBNeo. Se activa automáticamente al iniciar una partida, tanto si participas como si la ves en directo.
+Marcador personalizable para las partidas online de Fightcade FBNeo. Funciona tanto al jugar como al mirar una partida en directo. Incluye **Fightcade ScoreBar Layout Designer**, una aplicación para editar el marcador con vista previa.
 
-**Versión del mod:** 1.2  
-**Compatibilidad:** Fightcade 2.1.45 para Windows, con FBNeo 0.2.97.44-55.
+**Versión 1.5.3** · **Windows** · **Fightcade 2.1.45 con FBNeo 0.2.97.44-55**
 
-## Características
+[Descargar instalador v1.5.3](https://github.com/Nirvanatistos/Fightcade-Score-Bar-Advanced-v1.2/releases/tag/v1.5.3)
 
-- **Marcador en vivo.** Los puntajes muestran las victorias del set y cambian con una transición suave. El `VS` queda fijo en el centro de la barra, con los puntajes y los nicks a ambos lados.
-- **Banderas y rangos.** Cada bandera se ajusta al tamaño de la barra y aparece en su extremo, con el rango al lado. Si el jugador todavía está sin rango, se muestra `?`.
-- **Animación de entrada.** Aparecen en orden el fondo de la barra, las banderas y los rangos, el bloque inferior y, finalmente, los nicks, los puntajes y el `VS`.
-- **Avisos durante el set.** `Win` y `Lose` aparecen junto a los nicks durante unos tres segundos tras cada punto. En partidas ranked, `Match Point` indica que falta una victoria para ganar el set. Al completarlo, se muestran `Winner` y `Loser` antes de la salida animada.
-- **Información inferior.** El contador de espectadores aparece centrado sobre `Ranked Match (FT…)` o `Unranked Match`. El texto del tipo de partida se dibuja sin fondo.
-- **Personalización.** El mod respeta `Big Overlay`. El instalador conserva los archivos `background.png` y `spectators.png` de tu carpeta `emulator\fbneo\ui`.
+![Marcador de Fightcade Score Bar Advanced durante una partida de Garou](docs/images/marcador-en-partida.png)
+
+*Marcador durante una sesión de espectador. La partida ranked muestra el límite FT en la parte inferior.*
+
+![Dos jugadores durante una partida de Garou con el marcador superpuesto](docs/images/marcador-durante-la-pelea.png)
+
+*Partida en curso con las banderas, los rangos y el marcador de ambos jugadores. Las capturas de juego corresponden a pruebas del mod.*
+
+## Qué muestra el mod
+
+- **Marcador en vivo.** El VS queda centrado, con los nicks, puntajes, banderas y rangos a los lados. El signo `?` indica que el jugador aún no tiene rango en esa sala.
+- **Avisos del set.** `Win` y `Lose` aparecen brevemente al sumar una victoria. En ranked, `Match Point` indica que falta una victoria para completar el FT. Al finalizar el set, aparecen `Winner` y `Loser`.
+- **Información de la partida.** El bloque inferior muestra el contador de espectadores y el tipo de partida. En ranked muestra también el límite de victorias, por ejemplo `Ranked Match (FT5)`.
+- **Animaciones.** El fondo, las banderas, el bloque inferior y el marcador entran por etapas. Los puntajes cambian con una transición suave. El mod respeta **Big Overlay**.
 
 ## Instalación
 
-1. Descarga `fightcade score bar advanced.exe` desde **Releases**.
-2. Cierra Fightcade y cualquier ventana de FBNeo.
-3. Ejecuta el instalador y usa **Examinar** para seleccionar la carpeta que contiene `Fightcade2.exe`.
-4. Revisa el resumen de archivos y completa la instalación.
+1. Descarga el archivo `fightcade-score-bar-advanced-v1.5.3.exe` desde [Releases](https://github.com/Nirvanatistos/Fightcade-Score-Bar-Advanced-v1.2/releases/tag/v1.5.3).
+2. Cierra Fightcade, FBNeo y Layout Designer si están abiertos.
+3. Ejecuta el instalador. Usa **Examinar** para seleccionar la carpeta que contiene `Fightcade2.exe`.
+4. Revisa los archivos que se respaldarán y completa la instalación. Abre **Fightcade ScoreBar Layout Designer.exe** desde esa misma carpeta.
 
-El instalador reemplaza `emulator\fbneo\fcadefbneo.exe` y ajusta las opciones del overlay en `emulator\fbneo\config\fcadefbneo.ini`, conservando los demás ajustes. Cada instalación crea su propio respaldo en `Score Bar Advanced\Respaldos`. El archivo `Fightcade Score Bar Advanced - Changelog.txt` registra los cambios y la ubicación del respaldo.
+El instalador reemplaza `emulator/fbneo/fcadefbneo.exe`, ajusta las opciones del overlay en `fcadefbneo.ini` e instala el diseñador y el desinstalador. Las imágenes personalizadas, los perfiles y los temas existentes se conservan durante la instalación. El changelog registra los archivos afectados y la ubicación de los respaldos.
 
-## Cómo volver al original
+## Layout Designer
 
-Cierra Fightcade y FBNeo. Busca en el changelog el respaldo correspondiente a la instalación que quieres revertir. Para volver a la versión original de Fightcade, usa el respaldo anterior a la primera instalación del mod.
+![Layout Designer con la vista previa y la tabla de personalización](docs/images/layout-designer.png)
 
-- Copia `fcadefbneo.exe` del respaldo a `emulator\fbneo\`.
-- Copia `fcadefbneo.ini` del respaldo a `emulator\fbneo\config\`. Si esa instalación creó el `.ini` desde cero, el changelog indica cómo retirarlo.
+| Opción | Cómo usarla |
+| --- | --- |
+| **Color y opacidad** | Elige un color en la paleta de Windows o escribe `#RRGGBB` o `#AARRGGBB`. Usa **Ocultar** para dejar el elemento transparente. |
+| **Fuente** | Selecciona una fila de texto para cambiar su tipografía, tamaño, negrita, cursiva o subrayado. **Usar fuente original** restaura solo la fila seleccionada. |
+| **Animaciones** | Configura la entrada y salida de cada elemento. Puedes elegir fundidos, desplazamientos o movimiento desde el centro. **Probar entrada y salida** reproduce un ejemplo. |
+| **Posición** | Haz clic en un elemento de la vista previa y arrástralo o usa las flechas. Las banderas, rangos, nicks y puntajes se mueven horizontalmente dentro de su mitad. El VS permanece fijo. |
+| **Segunda fila** | Mueve los avisos del set entre la fila principal y la secundaria con el mouse o con ↑ y ↓. En la segunda fila, los avisos se ajustan a los bordes y al centro de su mitad. |
+| **Superposición** | El bloqueo viene activado por defecto. El rango sí puede colocarse sobre la bandera de su jugador. |
+| **Temas** | Elige uno de los diez temas incluidos y se cargará en la vista previa. **Guardar tema** guarda tus ajustes y las imágenes actuales en `Score Bar Advanced/Temas/Personales`. Puedes recuperar tus temas desde el mismo listado. |
+| **Modo oscuro** | Cambia la apariencia del diseñador. La barra dentro del juego conserva su tema. |
 
-## Firma y licencia
+Las imágenes de la barra y del contador se cargan desde `emulator/fbneo/ui/background.png` y `emulator/fbneo/ui/spectators.png`. El botón **Ayuda** muestra las dimensiones del fondo actual. Después de cambiar una de esas imágenes, usa **Recargar imágenes**.
 
-El instalador v1.2 no tiene firma Authenticode. Windows SmartScreen puede mostrar un aviso de editor desconocido. Microsoft Defender no encontró amenazas en el análisis local del instalador publicado para esta versión.
+**Guardar** aplica el diseño al volver a abrir FBNeo. Elegir un tema actualiza la vista previa y puedes ajustarlo antes de guardarlo.
 
-El mod se basa en [Fightcade FBNeo](https://github.com/fightcadeorg/fightcade-fbneo). El instalador incluye la licencia original de FBNeo y el código fuente modificado en `FBNeo-source.zip`.
+## Modo Torneo
 
-## Créditos y soporte
+![Modo Torneo en la vista previa con la categoría Casuals, un logo de ejemplo y la interfaz oscura](docs/images/modo-torneo.png)
 
-Mod creado por **[OSG]~Nirvana**. Para ayuda, reportes o sugerencias, visita el [Discord de soporte](https://discord.gg/rVyrXzDaE7).
+1. Activa **Modo Torneo** y elige **Torneo**, **Liga**, **Rey de la Colina** o **Casuals**.
+2. Pulsa **Añadir logo** para cargar una imagen. Puedes ajustar su tamaño y opacidad en **Editar logo**.
+3. Guarda y vuelve a abrir FBNeo.
+
+El logo se centra en la parte inferior, encima de la categoría elegida. En este modo se ocultan el icono y el número de espectadores. La categoría reemplaza a `Ranked Match` o `Unranked Match`.
+
+## Desinstalar
+
+1. Cierra Fightcade, FBNeo y Layout Designer.
+2. Abre **Desinstalar Fightcade Score Bar Advanced.exe** en la carpeta principal y confirma la restauración.
+
+El desinstalador recupera los archivos del respaldo, archiva los temas y demás archivos del mod en una carpeta junto a Fightcade y se elimina al terminar. El instalador queda disponible para volver a usarlo.
+
+## Firma, código fuente y soporte
+
+El instalador se distribuye sin firma Authenticode y Windows SmartScreen puede mostrar un aviso de editor desconocido.
+
+El mod está basado en [Fightcade FBNeo](https://github.com/fightcadeorg/fightcade-fbneo). La [release v1.5.3](https://github.com/Nirvanatistos/Fightcade-Score-Bar-Advanced-v1.2/releases/tag/v1.5.3) incluye el código fuente, la licencia original de FBNeo y los archivos de compilación del diseñador, el instalador y el desinstalador.
+
+Creado por **[OSG]~Nirvana**. Para preguntas o sugerencias, usa **Soporte/Ideas** en Layout Designer o visita el [Discord del proyecto](https://discord.gg/rVyrXzDaE7).
