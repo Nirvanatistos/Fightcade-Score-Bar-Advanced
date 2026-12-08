@@ -1,5 +1,9 @@
 # Historial de cambios
 
+## 1.6.2
+
+- Layout Designer se vuelve a abrir automáticamente al terminar una actualización iniciada desde **Actualizar ahora**.
+
 ## 1.6.1
 
 - Añade control de ancho y color del contorno por elemento de texto, con vista previa y guardado en perfiles y temas.
