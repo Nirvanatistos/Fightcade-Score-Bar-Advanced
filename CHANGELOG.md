@@ -1,5 +1,9 @@
 # Historial de cambios
 
+## 1.5.8
+
+- El aviso **Match Point** inicia su animación de salida a los 10 segundos. Cada jugador tiene su propio temporizador, también cuando ambos están a un punto de ganar.
+
 ## 1.5.7
 
 - Bloquea el cambio manual de ancho de columnas y altura de filas en Layout Designer.
