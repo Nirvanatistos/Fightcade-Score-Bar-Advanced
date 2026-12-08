@@ -1,5 +1,10 @@
 # Historial de cambios
 
+## 1.6.5
+
+- Corrige el repintado de la vista previa al maximizar, restaurar o redimensionar Layout Designer.
+- Adapta la vista previa y los controles a ventanas estrechas y ofrece desplazamiento cuando el espacio es insuficiente.
+
 ## 1.6.4
 
 - Match Point permanece visible de forma predeterminada. La casilla **10 s** de su fila permite retirarlo automáticamente después de ese tiempo.
