@@ -1,0 +1,19 @@
+# Historial de cambios
+
+## 1.5.5
+
+- Comprueba las nuevas versiones de GitHub al abrir Layout Designer.
+- Permite abrir la descarga, aplazar el aviso por 24 horas o saltar una versión. El botón **Buscar actualizaciones** permite volver a consultar manualmente.
+- Avisa si la versión de Fightcade difiere de la compatible o si cambió el ejecutable de FBNeo.
+
+## 1.5.4
+
+- Añade una casilla para mostrar u ocultar los paréntesis de cada puntaje, con vista previa en el diseñador y aplicación en FBNeo.
+
+## 1.5.3
+
+- Incluye diez temas, temas guardados por el usuario y edición de posiciones con vista previa.
+- Incluye modo oscuro y modo torneo con logo ajustable, categorías Torneo, Liga, Rey de la Colina y Casuals.
+- Incluye instalador con respaldo y desinstalador.
+
+Compatible con Fightcade 2.1.45 y Fightcade FBNeo 0.2.97.44-55.
