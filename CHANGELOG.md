@@ -1,5 +1,10 @@
 # Historial de cambios
 
+## 1.5.9
+
+- Muestra la versión instalada en la barra de título de Layout Designer.
+- La consulta manual muestra la versión instalada y la publicada en GitHub. La consulta utiliza la dirección actual del repositorio y solicita una respuesta actualizada.
+
 ## 1.5.8
 
 - El aviso **Match Point** inicia su animación de salida a los 10 segundos. Cada jugador tiene su propio temporizador, también cuando ambos están a un punto de ganar.
