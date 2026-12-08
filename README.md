@@ -12,7 +12,7 @@ Marcador personalizable para las partidas online de Fightcade FBNeo. Funciona ta
 
 ![Dos jugadores durante una partida de Garou con el marcador superpuesto](docs/images/marcador-durante-la-pelea.png)
 
-*Partida en curso con las banderas, los rangos y el marcador de ambos jugadores. Las capturas de juego corresponden a pruebas del mod.*
+*Partida en curso con las banderas, los rangos y el marcador de ambos jugadores. Las dos capturas de juego corresponden a pruebas de una versión anterior del mod.*
 
 ## Qué muestra el mod
 
@@ -32,7 +32,9 @@ El instalador reemplaza `emulator/fbneo/fcadefbneo.exe`, ajusta las opciones del
 
 ## Layout Designer
 
-![Layout Designer con la vista previa y la tabla de personalización](docs/images/layout-designer.png)
+![Layout Designer 1.5.6 con las casillas de paréntesis y el botón Buscar actualizaciones](docs/images/layout-designer.png)
+
+*Layout Designer 1.5.6. En la vista previa, P1 muestra su puntaje sin paréntesis y P2 los conserva.*
 
 | Opción | Cómo usarla |
 | --- | --- |
@@ -52,7 +54,7 @@ Las imágenes de la barra y del contador se cargan desde `emulator/fbneo/ui/back
 
 ## Modo Torneo
 
-![Modo Torneo en la vista previa con la categoría Casuals, un logo de ejemplo y la interfaz oscura](docs/images/modo-torneo.png)
+![Modo Torneo en Layout Designer 1.5.6 con la categoría Casuals, un logo al 75 % de opacidad y la interfaz oscura](docs/images/modo-torneo.png)
 
 1. Activa **Modo Torneo** y elige **Torneo**, **Liga**, **Rey de la Colina** o **Casuals**.
 2. Pulsa **Añadir logo** para cargar una imagen. Puedes ajustar su tamaño y opacidad en **Editar logo**.
