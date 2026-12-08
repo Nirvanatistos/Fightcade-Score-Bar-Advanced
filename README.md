@@ -34,7 +34,7 @@ Puedes instalar una versión nueva encima del mod existente. Cierra Fightcade, F
 
 ## Layout Designer
 
-![Layout Designer 1.6.4 con la casilla de 10 segundos para Match Point y el botón Contorno](docs/images/layout-designer.png)
+![Layout Designer 1.6.4 con la casilla de 10 segundos para Match Point y el botón Contorno](docs/images/layout-designer-v1.6.4.png)
 
 *Layout Designer 1.6.4 con el diseño Oro negro. La casilla **10 s** está desmarcada, de modo que **Match Point** permanece visible mientras dure esa situación.*
 
@@ -58,7 +58,7 @@ Las imágenes de la barra y del contador se cargan desde `emulator/fbneo/ui/back
 
 ## Modo Torneo
 
-![Modo Torneo en Layout Designer 1.5.6 con la categoría Casuals, un logo al 75 % de opacidad y la interfaz oscura](docs/images/modo-torneo.png)
+![Modo Torneo en Layout Designer 1.6.4 con la categoría Torneo, un logo de ejemplo y la interfaz oscura](docs/images/modo-torneo-v1.6.4.png)
 
 1. Activa **Modo Torneo** y elige **Torneo**, **Liga**, **Rey de la Colina** o **Casuals**.
 2. Pulsa **Añadir logo** para cargar una imagen. Puedes ajustar su tamaño y opacidad en **Editar logo**.
