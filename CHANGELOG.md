@@ -1,5 +1,10 @@
 # Historial de cambios
 
+## 1.5.7
+
+- Bloquea el cambio manual de ancho de columnas y altura de filas en Layout Designer.
+- Al actualizar sobre el mod existente, elimina las copias temporales de la versión reemplazada una vez terminada la instalación. Conserva el respaldo inicial para desinstalar.
+
 ## 1.5.6
 
 - Corrige el error de formato que podía impedir que se mostrara la tabla del Layout Designer. Las casillas de paréntesis siguen disponibles por separado en Puntaje P1 y Puntaje P2.
