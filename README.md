@@ -34,9 +34,9 @@ Puedes instalar una versión nueva encima del mod existente. Cierra Fightcade, F
 
 ## Layout Designer
 
-![Layout Designer 1.5.6 con las casillas de paréntesis y el botón Buscar actualizaciones](docs/images/layout-designer.png)
+![Layout Designer 1.6.4 con la casilla de 10 segundos para Match Point y el botón Contorno](docs/images/layout-designer.png)
 
-*Layout Designer 1.5.6. La vista previa muestra el tema **Oro negro** con los paréntesis activados para ambos puntajes.*
+*Layout Designer 1.6.4 con el diseño Oro negro. La casilla **10 s** está desmarcada, de modo que **Match Point** permanece visible mientras dure esa situación.*
 
 | Opción | Cómo usarla |
 | --- | --- |
