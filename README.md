@@ -10,9 +10,9 @@ Marcador personalizable para las partidas online de Fightcade FBNeo. Funciona ta
 
 *Marcador durante una sesión de espectador. La partida ranked muestra el límite FT en la parte inferior.*
 
-![Dos jugadores durante una partida de Garou con el marcador superpuesto](docs/images/marcador-durante-la-pelea.png)
+![Marcador superpuesto durante un K.O. en Garou](docs/images/marcador-durante-la-pelea.png)
 
-*Partida en curso con las banderas, los rangos y el marcador de ambos jugadores. Las dos capturas de juego corresponden a pruebas de una versión anterior del mod.*
+*Marcador durante un K.O. en Garou, con banderas, rangos y puntajes de ambos jugadores.*
 
 ## Qué muestra el mod
 
@@ -34,7 +34,7 @@ El instalador reemplaza `emulator/fbneo/fcadefbneo.exe`, ajusta las opciones del
 
 ![Layout Designer 1.5.6 con las casillas de paréntesis y el botón Buscar actualizaciones](docs/images/layout-designer.png)
 
-*Layout Designer 1.5.6. En la vista previa, P1 muestra su puntaje sin paréntesis y P2 los conserva.*
+*Layout Designer 1.5.6. La vista previa muestra el tema **Oro negro** con los paréntesis activados para ambos puntajes.*
 
 | Opción | Cómo usarla |
 | --- | --- |
