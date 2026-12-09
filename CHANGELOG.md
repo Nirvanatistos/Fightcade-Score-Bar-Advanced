@@ -1,5 +1,9 @@
 # Historial de cambios
 
+## 1.6.8
+
+- Guarda los datos auxiliares y los archivos de desinstalación en carpetas ocultas dentro de Fightcade. Los temas personales siguen disponibles desde el diseñador.
+
 ## 1.6.7
 
 - Permite mover el logo de torneo arrastrándolo en la vista previa y redimensionarlo desde las esquinas del marco.
