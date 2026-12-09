@@ -1,5 +1,9 @@
 # Historial de cambios
 
+## 1.6.6
+
+- Modo Torneo permite reducir el logo al 5 % y ajustar su posición horizontal y vertical desde **Editar logo**, con vista previa y guardado en el perfil.
+
 ## 1.6.5
 
 - Corrige el repintado de la vista previa al maximizar, restaurar o redimensionar Layout Designer.
