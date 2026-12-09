@@ -1,5 +1,9 @@
 # Historial de cambios
 
+## 1.6.7
+
+- Permite mover el logo de torneo arrastrándolo en la vista previa y redimensionarlo desde las esquinas del marco.
+
 ## 1.6.6
 
 - Modo Torneo permite reducir el logo al 5 % y ajustar su posición horizontal y vertical desde **Editar logo**, con vista previa y guardado en el perfil.

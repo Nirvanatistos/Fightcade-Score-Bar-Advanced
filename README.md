@@ -2,9 +2,9 @@
 
 Marcador personalizable para las partidas online de Fightcade FBNeo. Funciona tanto al jugar como al mirar una partida en directo. Incluye **Fightcade ScoreBar Layout Designer**, una aplicación para editar el marcador con vista previa.
 
-**Versión 1.6.6** · **Windows** · **Fightcade 2.1.45 con FBNeo 0.2.97.44-55**
+**Versión 1.6.7** · **Windows** · **Fightcade 2.1.45 con FBNeo 0.2.97.44-55**
 
-[Descargar instalador v1.6.6](https://github.com/Nirvanatistos/Fightcade-Score-Bar-Advanced/releases/tag/v1.6.6)
+[Descargar instalador v1.6.7](https://github.com/Nirvanatistos/Fightcade-Score-Bar-Advanced/releases/tag/v1.6.7)
 
 ![Marcador de Fightcade Score Bar Advanced durante una partida de Garou](docs/images/marcador-en-partida.png)
 
@@ -23,7 +23,7 @@ Marcador personalizable para las partidas online de Fightcade FBNeo. Funciona ta
 
 ## Instalación
 
-1. Descarga el archivo `fightcade-score-bar-advanced-v1.6.6.exe` desde [Releases](https://github.com/Nirvanatistos/Fightcade-Score-Bar-Advanced/releases/tag/v1.6.6).
+1. Descarga el archivo `fightcade-score-bar-advanced-v1.6.7.exe` desde [Releases](https://github.com/Nirvanatistos/Fightcade-Score-Bar-Advanced/releases/tag/v1.6.7).
 2. Cierra Fightcade, FBNeo y Layout Designer si están abiertos.
 3. Ejecuta el instalador. Usa **Examinar** para seleccionar la carpeta que contiene `Fightcade2.exe`.
 4. Revisa los archivos que se respaldarán y completa la instalación. Abre **Fightcade ScoreBar Layout Designer.exe** desde esa misma carpeta.
@@ -61,7 +61,7 @@ Las imágenes de la barra y del contador se cargan desde `emulator/fbneo/ui/back
 ![Modo Torneo en Layout Designer 1.6.4 con la categoría Torneo, un logo de ejemplo y la interfaz oscura](docs/images/modo-torneo-v1.6.4.png)
 
 1. Activa **Modo Torneo** y elige **Torneo**, **Liga**, **Rey de la Colina** o **Casuals**.
-2. Pulsa **Añadir logo** para cargar una imagen. En **Editar logo**, ajusta el tamaño (de 5 % a 150 %), la opacidad y la posición **Horizontal** y **Vertical**. Los valores negativos mueven el logo a la izquierda o hacia arriba. Los positivos lo mueven a la derecha o hacia abajo.
+2. Pulsa **Añadir logo** para cargar una imagen. Haz clic en el logo de la vista previa y arrástralo para moverlo. Arrastra una esquina del marco para cambiar su tamaño conservando las proporciones. **Editar logo** ofrece los mismos ajustes con valores numéricos y permite ajustar la opacidad.
 3. Guarda y vuelve a abrir FBNeo.
 
 La posición inicial del logo está centrada en la parte inferior, encima de la categoría elegida. **Restablecer logo** recupera esa posición, el tamaño y la opacidad originales. En este modo se ocultan el icono y el número de espectadores. La categoría reemplaza a `Ranked Match` o `Unranked Match`.
@@ -89,6 +89,6 @@ Si desinstalaste con la versión 1.6.2 o anterior, busca tus temas en `Score Bar
 
 El instalador se distribuye sin firma Authenticode y Windows SmartScreen puede mostrar un aviso de editor desconocido.
 
-El mod está basado en [Fightcade FBNeo](https://github.com/fightcadeorg/fightcade-fbneo). La [release v1.6.6](https://github.com/Nirvanatistos/Fightcade-Score-Bar-Advanced/releases/tag/v1.6.6) incluye el código fuente, la licencia original de FBNeo y los archivos de compilación del diseñador, el instalador y el desinstalador.
+El mod está basado en [Fightcade FBNeo](https://github.com/fightcadeorg/fightcade-fbneo). La [release v1.6.7](https://github.com/Nirvanatistos/Fightcade-Score-Bar-Advanced/releases/tag/v1.6.7) incluye el código fuente, la licencia original de FBNeo y los archivos de compilación del diseñador, el instalador y el desinstalador.
 
 Creado por **[OSG]~Nirvana**. Para preguntas o sugerencias, usa **Soporte/Ideas** en Layout Designer o visita el [Discord del proyecto](https://discord.gg/rVyrXzDaE7).
