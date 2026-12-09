@@ -68,7 +68,10 @@ La posición inicial del logo está centrada en la parte inferior, encima de la 
 
 ## Actualizaciones y compatibilidad
 
-La barra de título de Layout Designer muestra la versión instalada. El diseñador consulta GitHub al abrirse y, con **Buscar actualizaciones**, puedes comparar la versión instalada con la última publicada. Si hay una versión nueva, **Actualizar ahora** descarga el instalador y verifica su tamaño y huella SHA-256. Guarda el diseño y cierra Fightcade y FBNeo antes de continuar. El diseñador se cerrará, el instalador aplicará la actualización en la misma carpeta de Fightcade y volverá a abrir Layout Designer al terminar. **Recordar mañana** aplaza el aviso por 24 horas. **Saltar esta versión** silencia ese aviso hasta que se publique una versión posterior. Puedes volver a consultar en cualquier momento con **Buscar actualizaciones**.
+La barra de título de Layout Designer muestra la versión instalada. El diseñador consulta GitHub al abrirse y, con **Buscar actualizaciones**, puedes comparar la versión instalada con la última publicada. Si hay una versión nueva.
+- **Actualizar ahora** descarga el instalador y verifica su tamaño y huella SHA-256. Guarda el diseño y cierra Fightcade y FBNeo antes de continuar. El diseñador se cerrará, el instalador aplicará la actualización en la misma carpeta de Fightcade y volverá a abrir Layout Designer al terminar.
+- **Recordar mañana** aplaza el aviso por 24 horas.
+- **Saltar esta versión** silencia ese aviso hasta que se publique una versión posterior. Puedes volver a consultar en cualquier momento con **Buscar actualizaciones**.
 
 El mod instala una versión modificada de FBNeo. Una actualización de Fightcade puede reemplazar ese ejecutable o cambiar la compatibilidad, incluso si el marcador de Fightcade sigue disponible. El diseñador avisa si detecta otra versión de Fightcade o si cambió el ejecutable de FBNeo. En ese caso, consulta la compatibilidad indicada en la publicación antes de instalar el mod.
 
@@ -81,7 +84,11 @@ Si actualizas desde una versión anterior a la 1.6.0, usa una vez el instalador 
 1. Cierra Fightcade, FBNeo y Layout Designer.
 2. Abre **Desinstalar Fightcade Score Bar Advanced.exe** en la carpeta principal y confirma la restauración.
 
-El desinstalador restaura la configuración y los archivos que había antes del mod. Los temas personales quedan en `Score Bar Advanced/Temas/Personales` y vuelven a aparecer en el listado al reinstalar en la misma carpeta. Selecciona tu tema y pulsa **Guardar** para volver a aplicarlo. El desinstalador guarda los respaldos en la carpeta oculta `.scorebar-archives` dentro de Fightcade. El instalador queda disponible para volver a usarlo.
+El desinstalador restaura la configuración y los archivos que había antes del mod.
+Los temas personales quedan en `Score Bar Advanced/Temas/Personales` y vuelven a aparecer en el listado al reinstalar en la misma carpeta.
+Selecciona tu tema y pulsa **Guardar** para volver a aplicarlo.
+El desinstalador guarda los respaldos en la carpeta oculta `.scorebar-archives` dentro de Fightcade.
+El instalador queda disponible para volver a usarlo.
 
 Si desinstalaste con la versión 1.6.2 o anterior, busca tus temas en `Score Bar Advanced - Archivo …/Score Bar Advanced/Temas/Personales`, junto a la carpeta de Fightcade. Copia las carpetas de los temas que quieras recuperar a `Score Bar Advanced/Temas/Personales` dentro de Fightcade.
 
