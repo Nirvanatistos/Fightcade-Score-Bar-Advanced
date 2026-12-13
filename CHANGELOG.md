@@ -1,5 +1,9 @@
 # Historial de cambios
 
+## 1.6.11
+
+- Carga Direct3D 9 desde Windows para corregir el congelamiento con «Guru Meditation» observado al jugar online como participante. Validado en Samurai Shodown III.
+
 ## 1.6.8
 
 - Guarda los datos auxiliares y los archivos de desinstalación en carpetas ocultas dentro de Fightcade. Los temas personales siguen disponibles desde el diseñador.
